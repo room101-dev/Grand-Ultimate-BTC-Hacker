@@ -1,0 +1,47 @@
+# Build artifacts
+*.o
+*.lo
+*.la
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.pyc
+__pycache__/
+*.swp
+*.swo
+*~
+*.sav
+*.tmp
+*.log
+
+# Generated autotools files
+autom4te.cache/
+config.log
+config.status
+stamp-h1
+libsecp256k1.pc
+
+# Binaries from the 2021 snapshot (regenerate locally, do not commit)
+/brainflayer3/brainflayer
+/brainflayer3/brainflayer2
+/brainflayer3/brainflayer3
+/brainflayer3/blfchk
+/brainflayer3/blfchk2
+/brainflayer3/hexln
+/brainflayer3/hex2blf
+/brainflayer3/hex2blf2
+/brainflayer3/filehex
+/brainflayer3/ecmtabgen
+/brainflayer3/dldummy
+/brainflayer3/secp256k1/gen_context
+/brainflayer3/secp256k1/tests
+/hex2blf/hex2blf8
+/hex2blf/blfchk8
+/hex2blf/binchk
+/vanity-search/VanitySearch
+/vanity-flayer/vanflay
+/vanity-flayer/oclvanitygen
+/vanity-flayer/oclvanityminer
+/vanity-flayer/keyconv
