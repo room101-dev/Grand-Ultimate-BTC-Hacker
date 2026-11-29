@@ -27,9 +27,15 @@ But on a rig I'm see way more often, because I guess for the simple matter is th
 
 So what are the tools? All these tools are working, this list is to just explain the process;
 
+-1) all-blocks.py, this is the python utility to scrub the block chain of all high value addresses on the blockchain; These addresses are fed to the bloom filter constructor;
+
+[ It's a good idea to have a process that runs hourly to fetch any new btc's added to the block chain and pushed into your bloom filter, yes apply addresses to an existing blf file is fine; ]
+
 0.) Building the bloom filter (hex2blf), of course you need to run brain-flayer to generate the addresses, which will be fed to the bloom filter; Brain flayer uses the BTC research tools to collect all high value btc's on the block-chain ( > 0.01 btc )
 
 1.) hack up vanity-search, which  is the best gpu solution for generating keys, done the Vanity-Search has already been gutted and adapted to BTC hacking; 
+
+[ There is a loop4.sh bash file that shows the entire process running, once you have created the blf file; ]
 
 2.) add the 8gb bloom filter, note that linux only support 4gb shared memory, so the bloom must be cascaded, note that brain-flayer only used a 512mb bloom, so creating a 8gb bloom is a major task in software engineering ( now 16gb or bigger is now possible, 300M for gb isn't as important as raising size of bloom-filter reduces 'false-positive' to near zero;
 
