@@ -35,6 +35,8 @@ P_fp ≈ (1 − e^(−k·n/m))^k
 
 ## Bloom build time (disk write only)
 
+( Note you only write a BLF file ONCE; But first you need to run brain-flayer to collect the 100M valuable BTC addresses to feed to the blf creator )
+
 | Write speed | 8 GB file | 16 GB file |
 |---|---|---|
 | NVMe (2,500 MB/s) | 0.05 min | 0.11 min |
