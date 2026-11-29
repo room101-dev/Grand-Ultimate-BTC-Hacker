@@ -1,6 +1,6 @@
 # Grand-Ultimate-BTC-Hacker
 
-Two parts here random key search of bitcoin, and ECDLP high-level math analysis to map public-keys to private. The key-addr pairs are created in batches of 2k by GPU; Then passed to bloom-filter that can instantly verify if a valuable BTC is found; Throughput is about 1000MH/sec btc addresses 
+Two parts here random key search of bitcoin, and ECDLP high-level math analysis to map public-keys to private. The key-addr pairs are created in batches of 2k by GPU; Then passed to bloom-filter that can instantly verify if a valuable BTC is found; Throughput is about 1000MH/sec btc addresses ; Of course this easily scales, you could have a dozen gtx-1060-3gb cards all doing 500MH each ( 12x500MH)
 
 Here we are January 2027, and ETH has gone stake, and billions of GPU cards have NOTHING to do with their lives;
 
