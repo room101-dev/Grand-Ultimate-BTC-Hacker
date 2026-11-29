@@ -13,7 +13,7 @@ These old GTX1060-3gb cards are worthless, but just experimenting around I made 
 
 Normally the 1060-3 would do about 50MH/sec, but when I put the hacking tool on its own NVME m.2. on the MOBO I found that the 8gb bloom filter was almost 100% allowing the GPU to run at max
 
-Now I have 300M addresses from BTC that have value, placed in my 8gb bloom filter gives a false positive of one in a trillion-trillion-trillion, so not often
+Now I have 300M addresses from BTC that have value, placed in my 8gb bloom filter gives a false positive of one in a trillion, so not often
 
 The 250 MH/sec is how often a private key is created ( more on this later ), and then all possible (comp/uncomp) addresses (h160)  are ran through the bloom-filter, so the through-put is really 250 M & 300M , or almost 1,000 TH/SEC address compares, but really higher because I'm doing 4 different combinations so its 4,000 TH/sec, on just one card, but I'm doing six on a rig, so its 24 PH/sec
 
@@ -25,10 +25,14 @@ WHat's all this mean? Well in BTC secp256k1 you got 10e77 combos, 1/2 that to bi
 
 But on a rig I'm see way more often, because I guess for the simple matter is the napkin, is always different than real world.
 
-So what are the tools?
+So what are the tools? All these tools are working, this list is to just explain the process;
 
-1.) hack up vanity-search, which  is the best gpu solution for generating keys
-2.) add the 8gb bloom filter, note that linux only support 4gb shared memory, so the bloom must be cascaded, note that brain-flayer only used a 512mb bloom, so creating a 8gb bloom is a major task in software engineering
+0.) Building the bloom filter (hex2blf), of course you need to run brain-flayer to generate the addresses, which will be fed to the bloom filter; Brain flayer uses the BTC research tools to collect all high value btc's on the block-chain ( > 0.01 btc )
+
+1.) hack up vanity-search, which  is the best gpu solution for generating keys, done the Vanity-Search has already been gutted and adapted to BTC hacking; 
+
+2.) add the 8gb bloom filter, note that linux only support 4gb shared memory, so the bloom must be cascaded, note that brain-flayer only used a 512mb bloom, so creating a 8gb bloom is a major task in software engineering ( now 16gb or bigger is now possible, 300M for gb isn't as important as raising size of bloom-filter reduces 'false-positive' to near zero;
+
 3.) hack up vanity-search so that on every new key, its runs through the bloom-filter for every possible address that can be generated, comp, un-comp, h160, eth,...
 
 The Gtx-1060 only uses 970mb of memory, so in effect even the older gtx750 could be used here Smiley
