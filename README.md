@@ -4,7 +4,8 @@ Two parts here random key search of bitcoin, and ECDLP high-level math analysis 
 
 Here we are January 2027, and ETH has gone stake, and billions of GPU cards have NOTHING to do with their lives;
 
-**
+** See new revised bloom-math.md, relevant today for new AI agentic coding; The AI can understand the math, and optimize the bloom filter; IMHO, the key here is not increasing the bloom for more addresses, as there are only a few million addresses with BTC >0.01; The increase of bloom to 16gb decreases false-positive from 10e-8, to 10e-40;
+***
 
 Recently I have re-deployed my RTX-3070's from hacking btc do mining ETH, which is very profiitable now
 
